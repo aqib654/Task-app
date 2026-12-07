@@ -7,4 +7,4 @@ Route::get('/', function () {
     return view('welcome');
     });
 
-    Route::apiResource('leads', LeadController::class);
+    Route::apiResource('api/leads', LeadController::class);
